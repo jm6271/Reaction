@@ -1,23 +1,14 @@
 # Reaction
 
 Reaction is a simple desktop app that measures your visual reaction time.
-When the screen changes from red to green, click anywhere in the window as quickly as you can. The app records how long it takes for you to respond.
+When the test area changes from red to green, click it as quickly as you can. Each test measures five responses and uses the median as your result.
 
 Reaction time tests are commonly used in psychology, gaming, and sports training to measure how quickly a person can respond to a visual stimulus.
 
-## How It Works
-
-The test follows a simple sequence:
-
-1. Click the window to start.
-2. The background turns red, indicating that the test is about to begin.
-3. After a random delay, the background changes to **green**.
-4. Click as quickly as possible.
-5. The app displays the time between the color change and your click.
-
-The delay before the green signal is randomized so that the moment of the signal cannot be predicted.
+The dashboard shows a line chart of saved test results, your fastest saved result, and the average of your saved results. Reaction stores history locally in `%LOCALAPPDATA%\Reaction\history.json`.
 
 ## Screenshots
+![Dashboard](Screenshots/dashboard.png)
 
 ![Reaction screencapture](Screenshots/reaction.gif)
 
@@ -72,17 +63,16 @@ Currently **Windows is the only supported platform**.
 
 ## Usage
 
-1. Click anywhere in the window to begin.
-2. Wait for the background to change from red to green.
-3. Click again as quickly as you can.
-4. Your reaction time will be displayed.
-
-If you click before the green signal appears, the test ends and you will need to try again.
+1. Choose **New test** on the dashboard.
+2. Click the test area to start an attempt. After a random delay, the background changes from red to green.
+3. Click the test area as quickly as you can. An early click restarts the current attempt and keeps earlier, valid attempts.
+4. Complete five valid attempts. Choose **Save result** to add the median to your history, or **Discard result** to return to the dashboard.
 
 ## Tips
 - Focus on the center of the screen.
 - Keep your hand relaxed and ready to click.
 - Run multiple tests and compare your average reaction time.
+- Use a display with a high refresh rate (i.e. 120 Hz or more)
 
 ## License
 
